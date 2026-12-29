@@ -5,6 +5,14 @@ stable releases under npm's `latest` distribution tag.
 
 ## [Unreleased]
 
+## [1.0.12] - 2026-12-29
+
+### Security
+
+- Update development dependencies to remove vulnerable cross-spawn, minimatch, semver,
+  postcss-selector-parser, css-what and domutils versions. Runtime dependencies remain empty.
+- Refresh the pinned GitHub Actions for Node.js, Pages and CodeQL.
+
 ### Added
 
 - Added the verified iOS 27.3 beta 2 v2 build mapping `24C5049f`.
@@ -179,7 +187,8 @@ stable releases under npm's `latest` distribution tag.
 - Offline catalog integrity tests, documentation, issue forms, and weekly catalog discovery.
 - Hardened CI, security scanning, supply-chain attestations, and dual-registry release automation.
 
-[unreleased]: https://github.com/udid-tools/device-info/compare/v1.0.11...HEAD
+[unreleased]: https://github.com/udid-tools/device-info/compare/v1.0.12...HEAD
+[1.0.12]: https://github.com/udid-tools/device-info/compare/v1.0.11...v1.0.12
 [1.0.11]: https://github.com/udid-tools/device-info/compare/v1.0.10...v1.0.11
 [1.0.10]: https://github.com/udid-tools/device-info/compare/v1.0.9...v1.0.10
 [1.0.9]: https://github.com/udid-tools/device-info/compare/v1.0.8...v1.0.9
