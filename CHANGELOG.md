@@ -8,6 +8,9 @@ stable releases under npm's `latest` distribution tag.
 ### Added
 
 - Added the verified iOS 27.3 beta 2 v2 build mapping `24C5049f`.
+- Added stable iOS and iPadOS builds `21H472`, `22H401`, `23H226`, `23H250`, `24C69`, and `24C101`.
+- Added the 27.3 beta 3 and release candidate builds `24C5058a` and `24C65`, and both 27.4
+  beta 1 builds `24D5036h` and `24D5036l`.
 
 ## [1.0.11] - 2026-11-23
 

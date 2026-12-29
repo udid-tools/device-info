@@ -161,3 +161,22 @@ Accessed on 2026-11-18 for the verified device and OS-build additions in this re
 Accessed on 2026-11-25 for the verified OS-build addition in this repository update:
 
 - `24C5049f` → `27.3 beta 2` — AppleDB firmware record: <https://appledb.dev/firmware/iOS/24C5049f>; AppleDB source JSON: <https://raw.githubusercontent.com/littlebyteorg/appledb/37e1891503040c2483d83a0efde02e3c2ab4ab00/osFiles/iOS/24x%20-%2027.x/24C5049f.json>; Apple Developer release (`iOS 27.3 beta 2 v2`): <https://developer.apple.com/news/releases/?id=11192026a>
+
+## 2026-12-29 catalog update evidence
+
+The following Apple Developer releases and AppleDB records were checked on 2026-12-29.
+
+- [iPadOS 17.7.12](https://developer.apple.com/news/releases/release-20261221a/) — [`21H472` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iPadOS/21x%20-%2017.x/21H472.json)
+- [iOS 18.7.13](https://developer.apple.com/news/releases/release-20261221c/) — [`22H401` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iOS/22x%20-%2018.x/22H401.json)
+- [iPadOS 26.7.4](https://developer.apple.com/news/releases/release-20261214a/) — [`23H226` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iPadOS/23x%20-%2026.x/23H226.json)
+- [iPadOS 26.7.5](https://developer.apple.com/news/releases/release-20261221d/) — [`23H250` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iPadOS/23x%20-%2026.x/23H250.json)
+- [iOS 27.3 beta 3](https://developer.apple.com/news/releases/release-20261130f/) — [`24C5058a` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iOS/24x%20-%2027.x/24C5058a.json)
+- [iOS 27.3 release candidate](https://developer.apple.com/news/releases/release-20261207g/) — [`24C65` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iOS/24x%20-%2027.x/24C65.json)
+- [iOS 27.3](https://developer.apple.com/news/releases/release-20261214g/) — [`24C69` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iOS/24x%20-%2027.x/24C69.json)
+- [iOS 27.3.1](https://developer.apple.com/news/releases/release-20261221k/) — [`24C101` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iOS/24x%20-%2027.x/24C101.json)
+- [iOS 27.4 beta 1](https://developer.apple.com/news/releases/release-20261215f/) — [`24D5036h` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iOS/24x%20-%2027.x/24D5036h.json)
+- [iOS 27.4 beta 1 v2](https://developer.apple.com/news/releases/release-20261222f/) — [`24D5036l` on AppleDB](https://raw.githubusercontent.com/littlebyteorg/appledb/a24d2aa47b0b6d2990d9a9ca83c6a85a698a18c8/osFiles/iOS/24x%20-%2027.x/24D5036l.json)
+
+The final iPadOS 26.7.4 release reused the December 7 release candidate build `23H226`, so the
+catalog records the stable version. Apple lists `24D5036h` as “27.4 beta” and `24D5036l` as
+“27.4 beta 1 v2”. Both use the catalog label `27.4 beta 1` and retain their original build numbers.

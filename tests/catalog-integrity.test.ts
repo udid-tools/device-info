@@ -62,4 +62,29 @@ describe("catalog integrity", () => {
       "24C5049f": "27.3 beta 2",
     });
   });
+
+  it.each([
+    ["21H472", "iPad7,1", "iPadOS", "17.7.12", "stable", undefined],
+    ["22H401", "iPhone11,2", "iOS", "18.7.13", "stable", undefined],
+    ["23H226", "iPad8,1", "iPadOS", "26.7.4", "stable", undefined],
+    ["23H250", "iPad8,1", "iPadOS", "26.7.5", "stable", undefined],
+    ["24C5058a", "iPhone16,1", "iOS", "27.3", "beta", "beta 3"],
+    ["24C65", "iPhone16,1", "iOS", "27.3", "release-candidate", "release candidate"],
+    ["24C69", "iPhone16,1", "iOS", "27.3", "stable", undefined],
+    ["24C101", "iPhone16,1", "iOS", "27.3.1", "stable", undefined],
+    ["24D5036h", "iPhone16,1", "iOS", "27.4", "beta", "beta 1"],
+    ["24D5036l", "iPhone16,1", "iOS", "27.4", "beta", "beta 1"],
+  ] as const)(
+    "resolves the version and release channel for build %s",
+    (build, productIdentifier, platform, version, releaseChannel, releaseLabel) => {
+      expect(getOsVersion({ build, productIdentifier })).toEqual({
+        known: true,
+        build,
+        platform,
+        version,
+        releaseChannel,
+        releaseLabel,
+      });
+    }
+  );
 });
